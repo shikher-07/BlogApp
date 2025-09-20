@@ -1,0 +1,18 @@
+{
+    "title":"blog1",
+    "content":"s1",
+    "author":"me",
+    "draft":"false"
+}
+{
+    "title":"blog2",
+    "content":"s2",
+    "author":"me2",
+    "draft":"false"
+}
+{
+    "title":"blog3",
+    "content":"s3",
+    "author":"me3",
+    "draft":"true"
+}
